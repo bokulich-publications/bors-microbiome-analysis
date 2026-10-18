@@ -4,7 +4,7 @@ Notebooks and tables for the traditional Romanian bors fermentation microbiome s
 
 Associated paper: **Decoding the microbiota of borș: multifunctional potential of a traditional Romanian beverage fermentation**.
 
-Preprint DOI: [10.64898/2026.08.13.744363](https://doi.org/10.64898/2026.08.13.744363).
+Please cite: preprint DOI: [10.64898/2026.08.13.744363](https://doi.org/10.64898/2026.08.13.744363).
 
 | Folder | Description |
 | --- | --- |
