@@ -2,6 +2,10 @@
 
 Notebooks and tables for the traditional Romanian bors fermentation microbiome study, comparing household and commercial samples using bacterial 16S, fungal ITS, and culture-dependent observations.
 
+Associated paper: **Decoding the microbiota of borș: multifunctional potential of a traditional Romanian beverage fermentation**.
+
+Preprint DOI: [10.64898/2026.08.13.744363](https://doi.org/10.64898/2026.08.13.744363).
+
 | Folder | Description |
 | --- | --- |
 | [metadata-feature-tables](metadata-feature-tables/README.md) | Sample metadata, functional screening, and bacterial/fungal abundance, taxonomy, and core-score tables. |
